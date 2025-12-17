@@ -1,0 +1,7 @@
+__pycache__/
+*.pt
+runs/
+datasets/
+trained_models/
+venv/
+.env
